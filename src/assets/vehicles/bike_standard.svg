@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200">
+  <defs>
+    <linearGradient id="bike" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4ade80" />
+      <stop offset="1" stop-color="#22c55e" />
+    </linearGradient>
+  </defs>
+  <circle cx="90" cy="150" r="26" fill="#0f172a" />
+  <circle cx="270" cy="150" r="26" fill="#0f172a" />
+  <circle cx="90" cy="150" r="12" fill="#e2e8f0" />
+  <circle cx="270" cy="150" r="12" fill="#e2e8f0" />
+  <path d="M90 150l60-50h40l40 50" fill="none" stroke="url(#bike)" stroke-width="12" stroke-linecap="round" />
+  <path d="M190 100l20-30" fill="none" stroke="url(#bike)" stroke-width="10" stroke-linecap="round" />
+  <rect x="170" y="90" width="50" height="20" rx="8" fill="url(#bike)" />
+  <rect x="210" y="70" width="60" height="12" rx="6" fill="#0f172a" />
+  <rect x="120" y="118" width="60" height="18" rx="9" fill="#0f172a" opacity="0.4" />
+</svg>

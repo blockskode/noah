@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8" />
+      <stop offset="1" stop-color="#0ea5e9" />
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fafc" stop-opacity="0.9" />
+      <stop offset="1" stop-color="#cbd5f5" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+  <rect x="30" y="60" width="300" height="80" rx="30" fill="url(#body)" />
+  <rect x="90" y="40" width="180" height="60" rx="28" fill="url(#body)" />
+  <rect x="115" y="52" width="130" height="36" rx="16" fill="url(#glass)" />
+  <rect x="70" y="82" width="30" height="16" rx="8" fill="#0f172a" opacity="0.45" />
+  <rect x="260" y="82" width="30" height="16" rx="8" fill="#0f172a" opacity="0.45" />
+  <circle cx="90" cy="150" r="22" fill="#0f172a" />
+  <circle cx="270" cy="150" r="22" fill="#0f172a" />
+  <circle cx="90" cy="150" r="10" fill="#e2e8f0" />
+  <circle cx="270" cy="150" r="10" fill="#e2e8f0" />
+  <rect x="170" y="120" width="20" height="14" rx="6" fill="#fef3c7" />
+</svg>
